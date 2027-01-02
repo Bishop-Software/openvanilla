@@ -31,7 +31,7 @@
 	branch = master
 [submodule "plugins/MQ2AutoForage"]
 	path = plugins/MQ2AutoForage
-	url = https://github.com/RedGuides/MQ2AutoForage.git
+	url = https://github.com/Bishop-Software/MQ2AutoForage.git
 	branch = master
 [submodule "plugins/MQ2AutoGroup"]
 	path = plugins/MQ2AutoGroup
